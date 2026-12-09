@@ -13,8 +13,10 @@ More tools will follow as they are ready.
 
 ## How we build
 
-- **Polite with community APIs.** Tools that fetch OSRS data send an honest contact `User-Agent`, cache answers, serialize requests, and stay within a request budget. We do not scrape wiki pages or automate a browser against them.
-- **Privacy-minded.** Hosted apps collect as little as possible and work without an account unless a feature truly needs one. The Slayer Planner keeps your plan in your browser.
+We hold new work to these rules:
+
+- **Polite with community APIs.** A tool that fetches OSRS data uses the structured APIs, sends an honest contact `User-Agent`, caches answers, serializes requests, and stays within a request budget. We do not scrape wiki pages or automate a browser against them.
+- **Privacy-minded.** Hosted apps collect as little as possible, keep what they can in your browser, and work without an account unless a feature truly needs one.
 - **Small surface.** One clear job per tool, documented behavior, and no surprise network calls.
 
 ## Contact
