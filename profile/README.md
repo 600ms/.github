@@ -1,28 +1,22 @@
 # 600ms
 
-Tools and apps for Old School RuneScape.
+Tools and apps for the Old School RuneScape community.
 
-600ms is a small independent workshop. We build for players, and for the people who write RuneLite plugins, web apps, bots, and analysis scripts against OSRS data.
+600ms is an independent project building practical tools for OSRS players and developers working with OSRS data.
 
 ## Projects
 
-- **Slayer Planner**: plan Slayer tasks and block lists. [slayer-planner.600ms.dev](https://slayer-planner.600ms.dev)
-- **osrs-lookup**: a cached, rate-limited CLI and MCP gateway for OSRS Wiki and Grand Exchange data. In development.
-
-More tools will follow as they are ready.
+- **[Slayer Planner](https://slayer-planner.600ms.dev)**: plan Slayer tasks and block lists.
+- **[osrs-lookup](https://github.com/600ms/osrs-lookup)**: a cached, rate-limited CLI and read-only MCP server for OSRS Wiki and Grand Exchange data. See the [quick start](https://github.com/600ms/osrs-lookup#quick-start) or [release v0.1.0](https://github.com/600ms/osrs-lookup/releases/tag/v0.1.0).
 
 ## How we build
 
-We hold new work to these rules:
-
-- **Polite with community APIs.** A tool that fetches OSRS data uses the structured APIs, sends an honest contact `User-Agent`, caches answers, serializes requests, and stays within a request budget. We do not scrape wiki pages or automate a browser against them.
-- **Privacy-minded.** Hosted apps collect as little as possible, keep what they can in your browser, and work without an account unless a feature truly needs one.
-- **Small surface.** One clear job per tool, documented behavior, and no surprise network calls.
+We favor structured APIs, caching, sensible request budgets, privacy-minded defaults, and tools with a clear purpose. See our [contribution guide](https://github.com/600ms/.github/blob/main/CONTRIBUTING.md).
 
 ## Contact
 
-- Open an issue on the relevant repository.
-- For security reports, read the [security policy](https://github.com/600ms/.github/blob/main/SECURITY.md).
+- Questions and bugs: open an issue in the relevant repository.
+- Security reports: follow the [security policy](https://github.com/600ms/.github/blob/main/SECURITY.md).
 - Email: [osrs@600ms.dev](mailto:osrs@600ms.dev)
 
 ## Not affiliated
