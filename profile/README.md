@@ -7,7 +7,7 @@ Tools and apps for the Old School RuneScape community.
 ## Projects
 
 - **[Slayer Planner](https://slayer-planner.600ms.dev)**: plan Slayer tasks and block lists.
-- **[osrs-lookup](https://github.com/600ms/osrs-lookup)**: a cached, rate-limited CLI and read-only MCP server for OSRS Wiki and Grand Exchange data. See the [quick start](https://github.com/600ms/osrs-lookup#quick-start) or [release v0.1.0](https://github.com/600ms/osrs-lookup/releases/tag/v0.1.0).
+- **[osrs-lookup](https://github.com/600ms/osrs-lookup)**: a cached, rate-limited CLI and read-only MCP server for OSRS Wiki and Grand Exchange data. See the [quick start](https://github.com/600ms/osrs-lookup#quick-start) or [releases](https://github.com/600ms/osrs-lookup/releases).
 
 ## How we build
 
